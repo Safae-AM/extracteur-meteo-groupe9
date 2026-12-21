@@ -1,24 +1,24 @@
 {
   "current_condition": [
     {
-      "FeelsLikeC": "6",
-      "FeelsLikeF": "42",
-      "cloudcover": "0",
+      "FeelsLikeC": "5",
+      "FeelsLikeF": "41",
+      "cloudcover": "89",
       "humidity": "93",
-      "observation_time": "07:52 PM",
+      "observation_time": "10:22 PM",
       "precipInches": "0.0",
-      "precipMM": "0.2",
-      "pressure": "998",
-      "pressureInches": "29",
+      "precipMM": "0.3",
+      "pressure": "1002",
+      "pressureInches": "30",
       "temp_C": "8",
-      "temp_F": "47",
+      "temp_F": "46",
       "uvIndex": "0",
-      "visibility": "10",
-      "visibilityMiles": "6",
-      "weatherCode": "296",
+      "visibility": "2",
+      "visibilityMiles": "1",
+      "weatherCode": "266",
       "weatherDesc": [
         {
-          "value": "Light rain"
+          "value": "Light drizzle"
         }
       ],
       "weatherIconUrl": [
@@ -26,10 +26,10 @@
           "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0033_cloudy_with_light_rain_night.png"
         }
       ],
-      "winddir16Point": "WNW",
-      "winddirDegree": "302",
-      "windspeedKmph": "17",
-      "windspeedMiles": "10"
+      "winddir16Point": "NW",
+      "winddirDegree": "304",
+      "windspeedKmph": "14",
+      "windspeedMiles": "9"
     }
   ],
   "nearest_area": [
